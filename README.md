@@ -62,6 +62,8 @@ Jakeline Alzate Gómez
 
 
 
+Oscar Alberto Montoya Arango
+
 Organización del repositorio
 
 Los archivos del proyecto se encuentran organizados por módulos y escenarios, con el propósito de facilitar su identificación, revisión e integración.
